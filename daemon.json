@@ -1,0 +1,17 @@
+{
+  "name": "code-reviewer",
+  "id": "code-reviewer",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Reviews code for bugs, security issues, and best practices",
+  "author": "Vickson Enterprises",
+  "activation": {
+    "keywords": ["review", "code review", "check my code", "audit", "bugs"],
+    "trigger_phrases": ["review this code", "check for bugs", "audit my code"],
+    "always_active": false
+  },
+  "injection": {
+    "file": "SKILL.md",
+    "max_tokens": 2000
+  }
+}
